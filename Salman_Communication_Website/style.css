@@ -1,0 +1,1326 @@
+/* =====================================================
+   SALMAN COMMUNICATION
+   Premium Luxury Theme
+   Part 1/4
+===================================================== */
+
+:root{
+
+    --primary:#082A63;
+    --primary-light:#103A82;
+
+    --secondary:#C79245;
+    --secondary-light:#E5B86B;
+
+    --white:#FFFFFF;
+    --light:#F8FAFC;
+    --gray:#E5E7EB;
+
+    --text:#1F2937;
+    --muted:#6B7280;
+
+    --glass:rgba(255,255,255,.82);
+    --glass-border:rgba(199,146,69,.28);
+
+    --shadow:
+        0 20px 60px rgba(8,42,99,.15);
+
+    --shadow-hover:
+        0 30px 70px rgba(8,42,99,.22);
+
+    --radius:26px;
+
+    --transition:.35s cubic-bezier(.22,.61,.36,1);
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    background:var(--light);
+
+    color:var(--text);
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+}
+
+/* =======================================
+   PREMIUM BACKGROUND
+======================================= */
+
+.background{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    z-index:-2;
+
+    background:
+    linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #f8fbff 40%,
+        #eef5ff 100%
+    );
+
+}
+
+.gradient{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    animation:float 14s ease-in-out infinite;
+
+}
+
+.gradient1{
+
+    width:420px;
+
+    height:420px;
+
+    background:rgba(8,42,99,.16);
+
+    top:-140px;
+
+    left:-120px;
+
+}
+
+.gradient2{
+
+    width:350px;
+
+    height:350px;
+
+    background:rgba(199,146,69,.18);
+
+    bottom:-120px;
+
+    right:-80px;
+
+    animation-delay:2s;
+
+}
+
+.gradient3{
+
+    width:280px;
+
+    height:280px;
+
+    background:rgba(16,58,130,.12);
+
+    left:50%;
+
+    top:45%;
+
+    transform:translate(-50%,-50%);
+
+}
+
+.pattern{
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(
+
+    rgba(8,42,99,.05) 1px,
+
+    transparent 1px
+
+    );
+
+    background-size:22px 22px;
+
+}
+
+/* =======================================
+   WRAPPER
+======================================= */
+
+.wrapper{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+}
+
+/* =======================================
+   MAIN CARD
+======================================= */
+
+.glass-card{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:480px;
+
+    background:var(--glass);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid var(--glass-border);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:45px 34px;
+
+    overflow:hidden;
+
+    animation:fadeUp .9s ease;
+
+    transition:var(--transition);
+
+}
+
+.glass-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    padding:2px;
+
+    border-radius:inherit;
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    rgba(199,146,69,.7),
+
+    transparent 35%,
+
+    transparent 70%,
+
+    rgba(8,42,99,.4)
+
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite:xor;
+
+    mask-composite:exclude;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:var(--shadow-hover);
+
+}
+
+/* =======================================
+   LOGO
+======================================= */
+
+.logo-section{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.logo-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.logo-box img{
+
+    width:175px;
+
+    max-width:100%;
+
+    object-fit:contain;
+
+    filter:
+        drop-shadow(0 10px 25px rgba(8,42,99,.18));
+
+    transition:var(--transition);
+
+    animation:logoFloat 5s ease-in-out infinite;
+
+}
+
+.logo-box img:hover{
+
+    transform:scale(1.05);
+
+}
+
+.logo-section h1{
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+    letter-spacing:.5px;
+
+}
+
+.logo-section p{
+
+    color:var(--secondary);
+
+    margin-top:10px;
+
+    line-height:1.7;
+
+    font-size:.96rem;
+
+}
+
+/* =====================================================
+   PART 2/4
+   Buttons • Badge • Social Icons
+===================================================== */
+
+/* ==========================
+   TRUST BADGE
+========================== */
+
+.rating{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-top:22px;
+
+    padding:11px 22px;
+
+    background:#fff;
+
+    color:var(--primary);
+
+    border:1px solid rgba(199,146,69,.35);
+
+    border-radius:999px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    box-shadow:0 10px 25px rgba(8,42,99,.08);
+
+    transition:var(--transition);
+
+}
+
+.rating:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 35px rgba(8,42,99,.15);
+
+}
+
+.rating i{
+
+    color:var(--secondary);
+
+    font-size:1rem;
+
+}
+
+/* ==========================
+   LINKS
+========================== */
+
+.links{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:10px;
+
+}
+
+/* ==========================
+   LINK BUTTON
+========================== */
+
+.link-btn{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    text-decoration:none;
+
+    background:#fff;
+
+    color:var(--primary);
+
+    padding:18px 22px;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(8,42,99,.08);
+
+    border-left:5px solid var(--secondary);
+
+    box-shadow:
+
+    0 12px 25px rgba(8,42,99,.06);
+
+    transition:var(--transition);
+
+}
+
+.link-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:-120%;
+
+    top:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    transparent,
+
+    rgba(199,146,69,.25),
+
+    transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.link-btn:hover::before{
+
+    left:120%;
+
+}
+
+.link-btn:hover{
+
+    transform:translateY(-5px);
+
+    border-left-color:var(--primary);
+
+    box-shadow:
+
+    0 18px 45px rgba(8,42,99,.15);
+
+}
+
+/* ==========================
+   LEFT SIDE
+========================== */
+
+.link-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    font-weight:600;
+
+}
+
+.link-left i{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-size:1.15rem;
+
+    transition:.35s;
+
+}
+
+/* Individual Icon Colors */
+
+.fa-whatsapp{
+
+    color:#25D366;
+
+}
+
+.fa-instagram{
+
+    color:#E1306C;
+
+}
+
+.fa-facebook-f{
+
+    color:#1877F2;
+
+}
+
+.fa-tiktok{
+
+    color:#111111;
+
+}
+
+.fa-globe{
+
+    color:var(--primary);
+
+}
+
+.fa-star{
+
+    color:#F5B301;
+
+}
+
+.fa-location-dot{
+
+    color:#E53935;
+
+}
+
+/* Icon Hover */
+
+.link-btn:hover .link-left i{
+
+    transform:rotate(-10deg) scale(1.12);
+
+}
+
+/* ==========================
+   ARROW
+========================== */
+
+.arrow{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(199,146,69,.12);
+
+    color:var(--secondary);
+
+    transition:var(--transition);
+
+}
+
+.link-btn:hover .arrow{
+
+    transform:translateX(8px);
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ==========================
+   SOCIALS
+========================== */
+
+.socials{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-top:35px;
+
+}
+
+.socials a{
+
+    width:56px;
+
+    height:56px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    text-decoration:none;
+
+    font-size:1.25rem;
+
+    border:1px solid rgba(199,146,69,.3);
+
+    box-shadow:0 8px 20px rgba(8,42,99,.08);
+
+    transition:var(--transition);
+
+}
+
+/* Instagram */
+
+.socials a:nth-child(1){
+
+    color:#E1306C;
+
+}
+
+/* Facebook */
+
+.socials a:nth-child(2){
+
+    color:#1877F2;
+
+}
+
+/* WhatsApp */
+
+.socials a:nth-child(3){
+
+    color:#25D366;
+
+}
+
+/* TikTok */
+
+.socials a:nth-child(4){
+
+    color:#111111;
+
+}
+
+.socials a:hover{
+
+    transform:translateY(-7px) scale(1.08);
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-color:var(--secondary);
+
+}
+
+/* =====================================================
+   PART 3/4
+   Footer • Divider • Animations • Scrollbar
+===================================================== */
+
+/* ==========================
+   DIVIDER
+========================== */
+
+.divider{
+
+    width:100%;
+
+    height:1px;
+
+    margin:35px 0 25px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(199,146,69,.7),
+        transparent
+    );
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer{
+
+    text-align:center;
+
+    color:var(--muted);
+
+    line-height:1.8;
+
+}
+
+.footer p:first-child{
+
+    font-size:.95rem;
+
+    color:var(--primary);
+
+    font-weight:500;
+
+}
+
+.copyright{
+
+    margin-top:12px;
+
+    color:#8A8A8A;
+
+    font-size:.85rem;
+
+}
+
+/* ==========================
+   CUSTOM SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF3F8;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:linear-gradient(
+        180deg,
+        var(--secondary),
+        var(--primary)
+    );
+
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--primary);
+
+}
+
+/* ==========================
+   TEXT SELECTION
+========================== */
+
+::selection{
+
+    background:var(--secondary);
+
+    color:#fff;
+
+}
+
+/* ==========================
+   BUTTON FOCUS
+========================== */
+
+a:focus{
+
+    outline:none;
+
+}
+
+.link-btn:focus{
+
+    box-shadow:
+    0 0 0 4px rgba(199,146,69,.25);
+
+}
+
+/* ==========================
+   LOGO SHINE
+========================== */
+
+.logo-box{
+
+    position:relative;
+
+}
+
+.logo-box::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:170px;
+
+    height:170px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+
+        rgba(199,146,69,.18),
+
+        transparent 70%
+
+    );
+
+    z-index:-1;
+
+    animation:pulseGlow 4s infinite;
+
+}
+
+/* ==========================
+   CARD HOVER
+========================== */
+
+.glass-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ==========================
+   LINK ACTIVE
+========================== */
+
+.link-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================
+   SOCIAL ACTIVE
+========================== */
+
+.socials a:active{
+
+    transform:scale(.92);
+
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:none;
+
+    }
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translate(0,0);
+
+    }
+
+    50%{
+
+        transform:translate(35px,-30px);
+
+    }
+
+    100%{
+
+        transform:translate(0,0);
+
+    }
+
+}
+
+@keyframes logoFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulseGlow{
+
+    0%{
+
+        transform:scale(.9);
+
+        opacity:.2;
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+        opacity:.5;
+
+    }
+
+    100%{
+
+        transform:scale(.9);
+
+        opacity:.2;
+
+    }
+
+}
+
+/* ==========================
+   HOVER TRANSITIONS
+========================== */
+
+.logo-box img,
+.rating,
+.link-btn,
+.socials a{
+
+    transition:all .35s cubic-bezier(.22,.61,.36,1);
+
+}
+
+/* =====================================================
+   PART 4/4
+   Responsive • Final Polish
+===================================================== */
+
+/* ==========================
+   LARGE SCREENS
+========================== */
+
+@media (min-width:1200px){
+
+    .glass-card{
+
+        max-width:520px;
+
+        padding:55px 40px;
+
+    }
+
+    .logo-box img{
+
+        width:190px;
+
+    }
+
+}
+
+/* ==========================
+   TABLETS
+========================== */
+
+@media (max-width:992px){
+
+    .wrapper{
+
+        padding:30px 20px;
+
+    }
+
+    .glass-card{
+
+        max-width:500px;
+
+    }
+
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    .wrapper{
+
+        padding:20px;
+
+    }
+
+    .glass-card{
+
+        padding:35px 22px;
+
+        border-radius:22px;
+
+    }
+
+    .logo-box img{
+
+        width:145px;
+
+    }
+
+    .logo-section h1{
+
+        font-size:1.7rem;
+
+    }
+
+    .logo-section p{
+
+        font-size:.92rem;
+
+    }
+
+    .rating{
+
+        padding:10px 18px;
+
+        font-size:.82rem;
+
+    }
+
+    .link-btn{
+
+        padding:16px 18px;
+
+    }
+
+    .link-left{
+
+        gap:14px;
+
+        font-size:.95rem;
+
+    }
+
+    .link-left i{
+
+        width:42px;
+
+        height:42px;
+
+        font-size:1rem;
+
+    }
+
+    .arrow{
+
+        width:38px;
+
+        height:38px;
+
+    }
+
+    .socials{
+
+        gap:14px;
+
+    }
+
+    .socials a{
+
+        width:52px;
+
+        height:52px;
+
+        font-size:1.15rem;
+
+    }
+
+}
+
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width:480px){
+
+    .wrapper{
+
+        padding:15px;
+
+    }
+
+    .glass-card{
+
+        padding:28px 18px;
+
+    }
+
+    .logo-box img{
+
+        width:130px;
+
+    }
+
+    .logo-section h1{
+
+        font-size:1.45rem;
+
+    }
+
+    .logo-section p{
+
+        font-size:.88rem;
+
+        line-height:1.6;
+
+    }
+
+    .rating{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .link-btn{
+
+        padding:15px 16px;
+
+    }
+
+    .link-left{
+
+        gap:12px;
+
+    }
+
+    .link-left span{
+
+        font-size:.90rem;
+
+    }
+
+    .footer{
+
+        font-size:.85rem;
+
+    }
+
+}
+
+/* ==========================
+   EXTRA SMALL DEVICES
+========================== */
+
+@media (max-width:360px){
+
+    .logo-section h1{
+
+        font-size:1.25rem;
+
+    }
+
+    .logo-box img{
+
+        width:115px;
+
+    }
+
+    .link-left span{
+
+        font-size:.84rem;
+
+    }
+
+}
+
+/* ==========================
+   PREMIUM EFFECTS
+========================== */
+
+.glass-card{
+
+    animation:fadeUp .8s ease both;
+
+}
+
+.link-btn{
+
+    will-change:transform;
+
+}
+
+.socials a{
+
+    will-change:transform;
+
+}
+
+.logo-box img{
+
+    will-change:transform;
+
+}
+
+/* ==========================
+   REDUCE MOTION
+========================== */
+
+@media (prefers-reduced-motion:reduce){
+
+    *{
+
+        animation:none !important;
+
+        transition:none !important;
+
+        scroll-behavior:auto !important;
+
+    }
+
+}
+
+/* ==========================
+   PRINT
+========================== */
+
+@media print{
+
+    body{
+
+        background:#fff;
+
+    }
+
+    .background{
+
+        display:none;
+
+    }
+
+    .glass-card{
+
+        box-shadow:none;
+
+        border:1px solid #ddd;
+
+    }
+
+}
+
+/* =====================================================
+   END OF STYLE.CSS
+===================================================== */
